@@ -1,0 +1,3 @@
+Hello, Jagadeesh!
+This is file handling in Python.
+Appending new text.

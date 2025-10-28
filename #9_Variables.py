@@ -1,0 +1,10 @@
+#9 More on Variables in Python
+x = 10
+print(x)
+x = "Python"
+print(x)
+
+a = 5
+b = 10
+a, b = b, a
+print(a, b)
